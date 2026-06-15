@@ -1,0 +1,335 @@
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+/* BODY */
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(120deg,#ffe4ec,#ffd6e8);
+color:#333;
+line-height:1.6;
+transition:0.5s;
+}
+
+/* HEADER */
+header{
+background:linear-gradient(135deg,#ff4fa3,#ff85c1);
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.profile-img{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid white;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+margin-bottom:15px;
+}
+
+header h1{
+font-size:2.5rem;
+margin-bottom:10px;
+}
+
+.typing-text{
+font-size:18px;
+margin-bottom:20px;
+font-weight:500;
+}
+
+/* BUTTON */
+.btn{
+padding:12px 20px;
+background:white;
+color:#ff4fa3;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* NAVIGATION */
+nav{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:20px;
+flex-wrap:wrap;
+background:#1f1f1f;
+padding:15px;
+position:sticky;
+top:0;
+z-index:999;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff85c1;
+}
+
+/* SECTIONS */
+section{
+max-width:1000px;
+margin:40px auto;
+padding:30px;
+background:white;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+section:hover{
+transform:translateY(-5px);
+}
+
+h2{
+color:#ff4fa3;
+margin-bottom:20px;
+border-bottom:2px solid #ffd6e8;
+padding-bottom:10px;
+}
+
+h3{
+margin-top:20px;
+margin-bottom:10px;
+}
+
+/* LISTS */
+ul{
+list-style:none;
+}
+
+ul li{
+background:#fff0f6;
+margin:10px 0;
+padding:12px;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+ul li:hover{
+background:#ffd6e8;
+transform:translateX(5px);
+}
+
+/* SKILLS */
+.skill{
+margin-bottom:20px;
+}
+
+.skill p{
+margin-bottom:5px;
+font-weight:bold;
+}
+
+.bar{
+width:100%;
+height:22px;
+background:#ddd;
+border-radius:20px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+border-radius:20px;
+}
+
+.html{
+width:90%;
+background:#ff4fa3;
+}
+
+.css{
+width:85%;
+background:#ff4fa3;
+}
+
+.java{
+width:80%;
+background:#ff4fa3;
+}
+
+.communication{
+width:95%;
+background:#ff4fa3;
+}
+
+/* PROJECTS */
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.project-card{
+background:#fff0f6;
+padding:20px;
+border-radius:12px;
+text-align:center;
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:scale(1.05);
+}
+
+.project-card h3{
+color:#ff4fa3;
+margin-bottom:10px;
+}
+
+.project-card p{
+margin-bottom:15px;
+}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:12px;
+transition:0.4s;
+box-shadow:0 5px 10px rgba(0,0,0,0.15);
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* CONTACT */
+#contact{
+text-align:center;
+}
+
+#contact p{
+margin:10px 0;
+font-size:18px;
+}
+
+.socials{
+margin-top:20px;
+}
+
+.socials a{
+font-size:32px;
+margin:0 10px;
+color:#ff4fa3;
+transition:0.3s;
+}
+
+.socials a:hover{
+transform:scale(1.2);
+}
+
+/* BACK TO TOP */
+#topBtn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#ff4fa3;
+color:white;
+border:none;
+padding:15px 18px;
+border-radius:50%;
+cursor:pointer;
+font-size:18px;
+display:none;
+transition:0.3s;
+}
+
+#topBtn:hover{
+background:#e13b8f;
+}
+
+/* FOOTER */
+footer{
+background:#1f1f1f;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+/* DARK MODE */
+.dark-mode{
+background:#121212;
+color:white;
+}
+
+.dark-mode section{
+background:#1f1f1f;
+color:white;
+}
+
+.dark-mode nav{
+background:black;
+}
+
+.dark-mode footer{
+background:black;
+}
+
+.dark-mode h2{
+color:#ff85c1;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+header h1{
+font-size:2rem;
+}
+
+.profile-img{
+width:140px;
+height:140px;
+}
+
+nav{
+flex-direction:column;
+}
+
+section{
+margin:20px;
+padding:20px;
+}
+
+.projects{
+grid-template-columns:1fr;
+}
+
+.gallery{
+grid-template-columns:1fr;
+}
+
+}
